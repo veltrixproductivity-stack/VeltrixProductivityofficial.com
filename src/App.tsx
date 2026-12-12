@@ -100,7 +100,8 @@ export default function App() {
         hash === '#apps' ||
         hash === '#pockiva' ||
         hash === '#needly' ||
-        hash === '#contact'
+        hash === '#contact' ||
+        hash === '#qr-share'
       ) {
         setView('veltrix');
         requestAnimationFrame(() => scrollToElementWithOffset(hash.slice(1)));
@@ -225,6 +226,10 @@ export default function App() {
           &nbsp;•&nbsp;{' '}
           <button type="button" onClick={() => handleScrollTo('apps')}>
             Last Projects
+          </button>{' '}
+          &nbsp;•&nbsp;{' '}
+          <button type="button" onClick={() => handleScrollTo('qr-share')}>
+            Website QR
           </button>{' '}
           &nbsp;•&nbsp;{' '}
           <a href={PLAY_STORE_DEV_URL} target="_blank" rel="noopener noreferrer">

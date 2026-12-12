@@ -5,6 +5,8 @@ export const POCKIVA_PLAY_URL =
   'https://play.google.com/store/apps/details?id=com.veltrixproductivity.pockiva';
 export const NEEDLY_PLAY_URL =
   'https://play.google.com/store/apps/details?id=com.veltrixproductivity.needly';
+export const LIVE_WEBSITE_URL =
+  'https://veltrixproductivityofficialcom-zeta.vercel.app';
 
 export interface ServiceModule {
   badge: string;

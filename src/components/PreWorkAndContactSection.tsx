@@ -8,6 +8,7 @@ import {
   STUDIO_EMAIL,
 } from '../data/studioData';
 import { playTapFeedback } from '../utils/feedback';
+import { StudioQrShareCard } from './StudioQrShareCard';
 
 interface PreWorkAndContactSectionProps {
   selectedTierId: string;
@@ -517,6 +518,8 @@ export function PreWorkAndContactSection({
             </div>
           </form>
         </div>
+
+        <StudioQrShareCard />
       </section>
     </>
   );
