@@ -4,6 +4,7 @@ import {
   PLAY_STORE_DEV_URL,
   STUDIO_EMAIL,
 } from '../data/studioData';
+import needlyLogo from '../assets/images/needly-logo.jpg';
 import { playTapFeedback } from '../utils/feedback';
 
 export type NeedlyLegalTab = 'needly-privacy' | 'needly-terms';
@@ -39,7 +40,7 @@ export function NeedlyLegalPage({
           >
             <div className="brand-logo-box" style={{ padding: 0 }}>
               <img
-                src="/src/assets/images/needly-logo.jpg"
+                src={needlyLogo}
                 alt="Needly Logo"
                 style={{ objectFit: 'cover', borderRadius: '9px' }}
               />

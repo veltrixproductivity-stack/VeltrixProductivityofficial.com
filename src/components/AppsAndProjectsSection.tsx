@@ -1,3 +1,5 @@
+import needlyLogo from '../assets/images/needly-logo.jpg';
+import pockivaLogo from '../assets/images/pockiva-logo.jpg';
 import { NEEDLY_PLAY_URL, POCKIVA_PLAY_URL } from '../data/studioData';
 import { playTapFeedback } from '../utils/feedback';
 
@@ -27,7 +29,7 @@ export function AppsAndProjectsSection({
           <div className="app-identity">
             <div className="app-icon">
               <img
-                src="/src/assets/images/pockiva-logo.jpg"
+                src={pockivaLogo}
                 alt="Pockiva Expense Tracker Logo"
               />
             </div>
@@ -119,7 +121,7 @@ export function AppsAndProjectsSection({
           <div className="app-identity">
             <div className="app-icon">
               <img
-                src="/src/assets/images/needly-logo.jpg"
+                src={needlyLogo}
                 alt="Needly Grocery List Logo"
               />
             </div>

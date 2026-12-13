@@ -1,3 +1,4 @@
+import veltrixLogo from '../assets/images/veltrix-logo.jpg';
 import { PLAY_STORE_DEV_URL } from '../data/studioData';
 import { playTapFeedback } from '../utils/feedback';
 
@@ -25,7 +26,7 @@ export function VeltrixNavbar({
         >
           <div className="brand-logo-box">
             <img
-              src="/src/assets/images/veltrix-logo.jpg"
+              src={veltrixLogo}
               alt="Veltrix Productivity VP Logo"
             />
           </div>

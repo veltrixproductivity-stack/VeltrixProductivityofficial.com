@@ -12,6 +12,7 @@ import {
   POCKIVA_PLAY_URL,
   STUDIO_EMAIL,
 } from './data/studioData';
+import veltrixBanner from './assets/images/veltrix-banner.jpg';
 import { playTapFeedback, scrollToElementWithOffset } from './utils/feedback';
 
 type PageView = 'veltrix' | 'pockiva' | 'needly';
@@ -144,7 +145,7 @@ export default function App() {
       <section className="hero" id="top">
         <div className="banner-wrapper">
           <img
-            src="/src/assets/images/veltrix-banner.jpg"
+            src={veltrixBanner}
             alt="Veltrix Productivity Banner"
           />
         </div>

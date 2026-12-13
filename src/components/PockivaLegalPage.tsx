@@ -4,6 +4,7 @@ import {
   POCKIVA_PLAY_URL,
   STUDIO_EMAIL,
 } from '../data/studioData';
+import pockivaLogo from '../assets/images/pockiva-logo.jpg';
 import { playTapFeedback } from '../utils/feedback';
 
 export type PockivaLegalTab = 'pockiva-privacy' | 'pockiva-terms';
@@ -39,7 +40,7 @@ export function PockivaLegalPage({
           >
             <div className="brand-logo-box" style={{ padding: 0 }}>
               <img
-                src="/src/assets/images/pockiva-logo.jpg"
+                src={pockivaLogo}
                 alt="Pockiva Logo"
                 style={{ objectFit: 'cover', borderRadius: '9px' }}
               />
